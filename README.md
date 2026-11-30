@@ -32,19 +32,19 @@ A Power BI dashboard exploring COVID-19 cases across Kalyan-Dombivli using clean
 
 ### Overview
 
-![Overview](powerbi/screenshots/overview.png)
+![Overview](powerbi/Screenshots/overview.png)
 
 January 2022 accounted for approximately 69% of all recorded cases.
 
 ### Zone Comparison
 
-![Zone Comparison](powerbi/screenshots/zone-comparison.png)
+![Zone Comparison](powerbi/Screenshots/zone-comparison.png)
 
 Kalyan West and Kalyan East together accounted for approximately 68.7% of recorded cases.
 
 ### About Project
 
-![About Project](powerbi/screenshots/about-project.png)
+![About Project](powerbi/Screenshots/about-project.png)
 
 The project documents the data source, cleaning process, methodology, and limitations.
 
@@ -65,7 +65,7 @@ kdmc-covid-analysis/
 │   └── kdmc_covid_clean.csv
 ├── powerbi/
 │   ├── KDMC_COVID19_Dashboard.pbix
-│   └── screenshots/
+│   └── Screenshots/
 │       ├── overview.png
 │       ├── zone-comparison.png
 │       └── about-project.png

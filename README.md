@@ -72,6 +72,21 @@ kdmc-covid-analysis/
 └── notebooks/
     └── KDMC_COVID19_Data_Cleaning.ipynb
 ```
+## Data Source
+
+Daily case figures were collected from the Smart City KDMC COVID-19 Tracker (KDMC COVID-19 Dashboard) and compiled into a single dataset. The four zones were taken directly from the original dashboard, with no ward-level grouping. This is an independently compiled dataset and is not an official KDMC publication.
+
+## Limitations
+
+- The dataset contains 327 recorded days out of the 365-day period, so monthly totals cover recorded days only.
+- Figures are reported cases, not true infections, and depend on testing and reporting practices.
+- The source dashboard may be archived, so the figures may not be independently verifiable today.
+
+## Links
+
+- [Kaggle dataset](https://www.kaggle.com/datasets/pkunalsr89/covid-numbers-of-kdmc)
+- [Kaggle notebook](https://www.kaggle.com/code/pkunalsr89/cnkdmc)
+- [LinkedIn](https://www.linkedin.com/in/kunal-pagare-32b718242)
 
 ## Author
 
